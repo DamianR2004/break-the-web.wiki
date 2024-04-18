@@ -27,3 +27,5 @@ Ook werkten de carrousels niet meer nadat JS was uitgeschakeld. Ook als ik het p
 
 Wat ook niet werkte was het kiezen van verschillende producten. Als je toch op een productpagina kwam was het niet mogelijk om een configuratie samen te stellen of het artikel in de winkelmand te zetten. Dus mocht je javascript niet werken dan kan je niks bestellen. Daarnaast kunnen prijzen en andere details over het product niet worden ingeladen.
 
+## Toetsenbord en muis
+
