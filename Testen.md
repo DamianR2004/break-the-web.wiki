@@ -29,3 +29,10 @@ Wat ook niet werkte was het kiezen van verschillende producten. Als je toch op e
 
 ## Toetsenbord en muis
 
+Ook heb ik nog even de site getest op toetsenbord en muis terwijl mijn javascript uitstond. 
+Het enige wat hier werkte was het zien van linkjes (onderin het scherm) en naar andere dingen gaan op de site.
+
+Daarnaast waren er geen outlines om de links en andere elementen te zien.
+
+
+
