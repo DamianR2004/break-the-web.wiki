@@ -19,11 +19,7 @@ Het eerste wat ik heb geprobeerd is het uitzetten van javascript voor de website
 1. Dropdown menus werkten niet meer
 De dropdown menus binnen de site gingen kapot toen ik js uit het gezet. Dit had voorkomen kunnen worden door een detail element te gebruiken die je later weer met CSS kan stylen.
 
-2. Carrousels 
-
-Ook werkten de carrousels niet meer nadat JS was uitgeschakeld. Ook als ik het probeerde om met het keyboard te wisselen deed dit het ook niet goed.
-
-3. Producten
+2. Producten
 
 Wat ook niet werkte was het kiezen van verschillende producten. Als je toch op een productpagina kwam was het niet mogelijk om een configuratie samen te stellen of het artikel in de winkelmand te zetten. Dus mocht je javascript niet werken dan kan je niks bestellen. Daarnaast kunnen prijzen en andere details over het product niet worden ingeladen.
 
